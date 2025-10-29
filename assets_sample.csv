@@ -1,0 +1,6 @@
+Asset_ID,Device_Name,IP_Address,Firmware_Version,Vendor,Protocol,Open_Ports,Zone,Last_Patch_Date,Criticality
+A001,PLC-01,192.168.1.10,1.2.3,Siemens,Modbus,3,L1,2022-05-10,High
+A002,HMI-01,192.168.1.20,2.1.0,Rockwell,OPC-UA,8,L2,2021-09-01,Medium
+A003,Eng-WS,192.168.1.50,10.0.1,Dell,SMB/RDP,12,L3,2020-03-15,High
+A004,Sensor-01,192.168.1.5,0.9,ABB,Modbus,2,L0,2023-02-01,Low
+A005,Historian,192.168.2.100,4.0,GE,OPC-UA/SQL,10,L3,2021-10-10,High
